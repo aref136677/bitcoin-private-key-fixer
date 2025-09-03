@@ -1,4 +1,3 @@
-const yargs = require('yargs')
 const qrcode = require('qrcode-terminal')
 
 const utils = require('./utils')
@@ -14,7 +13,7 @@ function printPrivateKey (privateKey) {
   qrcode.generate(privateKey)
 }
 
-const argv = yargs
+const argv = (require('yargs'))
   .options({
     publicAddress: {
       demand: true,
